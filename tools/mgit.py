@@ -3951,6 +3951,8 @@ Examples:
         print_error(f"Unexpected error: {e}")
         import traceback
 
+import utils.transport
+import utils.session
         traceback.print_exc()
         sys.exit(1)
 
